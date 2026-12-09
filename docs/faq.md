@@ -22,7 +22,7 @@ slug: /faq
 	- **Report an issue:** [https://scriptureforge.freshdesk.com/support/tickets/new](https://scriptureforge.freshdesk.com/support/tickets/new) email: help@scriptureforge.org
 	- **Questions and Support:** email: help@scriptureforge.org
 
-## Questions on sources and training the model {#1b30d745ac9e80e791d9f0c3ee971c5c}
+## Questions on sources and training a translation model {#1b30d745ac9e80e791d9f0c3ee971c5c}
 
 1. How do I improve the quality of my drafts?
 
@@ -48,32 +48,36 @@ slug: /faq
 
 	_It means that setting the source was unsuccessful. You can refresh the page and try again._
 
-## Questions on drafting {#1b30d745ac9e8095b256da102cecb88a}
+## Questions on draft generation {#1b30d745ac9e8095b256da102cecb88a}
 
 1. How long does it take to generate my draft?
 
 	_Drafts currently take roughly an hour and a half to generate, but can sometimes take much longer depending on server availability and the number of books requested. If the draft generation is taking an unusually long time, please reach out to us to report the issue._
 
-2. How will I know when my draft is done?
+2. Can I turn off my computer while the draft is being generated?
+
+   _Yes. The draft is being generated on remote servers and will be available on the "Generate draft" page when it is complete. Once you have clicked the "Generate draft" button, your draft is in process and you can close your browser or turn off the computer without affecting the draft generation process._
+
+4. How will I know when my draft is done?
 
 	_You can opt-in to receive email notifications when your draft generation completes, so you'll be notified immediately. Alternatively, you can check the "Generate draft" page to see the status. When it's done, you'll see a message similar to this:_
 
 	![](./267304602.png)
 
-3. Why does my book only have Chapter 1 in the project?
+5. Why does my book only have Chapter 1 in the project?
 
 	- _Adding a draft to the project happens on a chapter-by-chapter basis from the "Generated draft" tab in the Edit & review page. So if only one chapter is added, it will be the only chapter available in the project. Other chapters will have to be added individually._
 	- _You can add the whole book by navigating to "Generate draft" and finding the draft that has been generated. Click "Add to a project" and choose the project you want to add it to._
 
-4. Why does my button say "re-add to project"?
+6. Why does my button say "re-add to project"?
 
 	_If you edit a chapter after "adding to project" and want to revert to the unedited SF draft, you can re-import the original draft by clicking the "Re-add to project" button._
 
-5. What does the History tab show?
+7. What does the History tab show?
 
 	_The History tab shows previous versions of the selected chapter. To restore a chapter, select the version you want and click "Restore this version."_
 
-6. Why is my book introduction cut short?
+8. Why is my book introduction cut short?
 
    _Scripture Forge uses the NLLB model to generate drafts. NLLB is a sentence model, and it is most accurate with short segments of text. To maximize accuracy, there is a limit of 200 tokens (word parts) per translated segment, and any text after that point is cut off. Scripture verses are translated one-by-one and very rarely exceed this limit. Paragraph-length book introductions that are longer than the allowed length will be cut off short, and only the first portion will be translated._
 
