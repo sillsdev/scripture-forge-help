@@ -1,90 +1,90 @@
 ---
-title: Adding Questions
+title: Adicionando perguntas
 sidebar_position: 1
 slug: /adding-questions
 ---
 
 import ReactPlayer from "react-player";
 
-## Add Questions to the Project {#1850d745ac9e80e09444cb3564752e31}
+## Adicionar perguntas ao Projeto {#1850d745ac9e80e09444cb3564752e31}
 
-In order to get feedback on your translation, you'll need to add comprehension checking questions. You can import questions created by someone else, or create your own.
+Para receber comentários sobre sua tradução, você precisará incluir perguntas para verificar a compreensão. Você pode importar perguntas criadas por outros, ou criar a sua própria pergunta.
 
 :::note
 
-Currently the only way to get feedback from community checkers is to ask checking questions. Some project administrators have asked for checkers to be able to add comments to the text even without a question present. If that's something your project may benefit from, please [voice your support for the proposal](https://community.scripture.software.sil.org/t/feature-request-comments-to-any-bible-verse-chosen/2506/6) on the [Scripture Forge community site](https://community.scripture.software.sil.org/).
+Atualmente, a única maneira de obter feedback dos revisores da comunidade é fazer perguntas de revisão. Alguns administradores de projetos solicitaram que os revisores pudessem adicionar comentários ao texto, mesmo que não haja uma pergunta. Se isso for algo que possa beneficiar o seu projeto, por favor, [manifeste seu apoio à proposta](https://community.scripture.software.sil.org/t/feature-request-comments-to-any-bible-verse-chosen/2506/6) no [site da comunidade Scripture Forge](https://community.scripture.software.sil.org/).
 
 :::
 
 <div class="player-wrapper"><ReactPlayer controls url="https://youtu.be/J-led5En3D8" /></div>
 
-### Creating questions individually in Scripture Forge {#1850d745ac9e8031908ef693ff578eec}
+### Criando perguntas individualmente no Scripture Forge {#1850d745ac9e8031908ef693ff578eec}
 
-To add questions to your project, click on **Manage questions** under the **Community Checking** section in the navigation sidebar. Then click on the **Add Question** button. A dialog will open that will allow you to create a question.
+Para adicionar perguntas ao seu projeto, clique em **Gerenciar perguntas** na seção **Verificação da Comunidade** na barra lateral de navegação. Em seguida, clique no botão **Adicionar pergunta**. Um diálogo abrirá e permitirá que você crie uma pergunta.
 
-A question can apply to a single verse, or multiple verses. Type a reference into the **Scripture reference** box, or click the dropdown arrow to select a book, chapter, and verse. If you want the question to span multiple verses, enter an end reference in the second box. Once you've input a reference, the text will show up, with the verses you chose highlighted.
+Uma pergunta pode ser aplicada a um único versículo ou a vários versículos. Digite uma referência na caixa **Referência Bíblica** ou clique na seta do menu suspenso para selecionar um livro, capítulo e versículo. Se você quiser que a pergunta abranja vários versículos, insira uma referência final na segunda caixa. Depois que você inserir uma referência, o texto será exibido, com os versículos que você escolheu destacados.
 
-Type your question into the **Question** box. If you want to add an audio version of the question, click the **Record** button. You may be prompted to give permission to access your microphone. When you have finished recording, click **Stop Recording**. You can then play the recording to hear how it sounds. Click the **Try Again** button if you're not satisfied with it. You can also upload an audio file instead of recording, if you prefer.
+Digite sua pergunta na caixa **Pergunta**. Se você deseja adicionar uma versão de áudio da pergunta, clique no botão **Gravar**. Pode ser que você receba uma solicitação para dar acesso ao seu microfone. Quando você terminar de gravar, clique em **Parar Gravação**. Você pode então reproduzir a gravação para ouvir como ficou. Clique no botão **Tentar novamente** se não estiver satisfeito com o resultado. You can also upload an audio file instead of recording, if you prefer.
 
-Click **Save** and your question will be added to the list of community checking questions.
+Clique em **Salvar** e sua pergunta será adicionada à lista de perguntas para revisão da comunidade.
 
 ![](./1916935940.png)
 
 ### Importing questions from a spreadsheet {#1850d745ac9e8085960dd88b648f0c7a}
 
-Creating questions one by one can be tedious, so we've also made it possible to import questions from a spreadsheet. You can use a program such as Microsoft Excel, Google Sheets, or LibreOffice Calc to create or edit a list of questions. If you're looking for a set of pre-made questions, consider the [unfoldingWord® Translation Questions](https://git.door43.org/unfoldingWord/en_tq). If you go to the linked page and click on one of the files, you can then download it, open it as a spreadsheet, and edit the list of questions.
+Criar perguntas uma a uma pode ser cansativo, mas você também pode importar perguntas de uma planilha. Você pode utilizar um programa como o Microsoft Excel, Google Sheets, ou o LibreOffice Calc para criar ou editar uma lista de perguntas. Se você está procurando um conjunto de perguntas prontas, considere as [perguntas de tradução unfoldingWord®️](https://git.door43.org/unfoldingWord/en_tq). Se você acessar a página do link e clicar em um dos arquivos, poderá baixá-lo, abri-lo como uma planilha e editar a lista de perguntas.
 
-Here's an example of how the rows in your spreadsheet should look in order to be able to import it to Scripture Forge:
+Aqui está um exemplo de como as linhas da sua planilha devem estar organizadas para que seja possível importá-la para o Scripture Forge:
 
-| Reference                 | Question                                                |
-| ------------------------- | ------------------------------------------------------- |
-| HEB 1:1   | What does "our fathers" refer to?                       |
-| HEB 1:2   | What does it mean that the Son is "heir of all things"? |
-| HEB 1:2-3 | Who is the "Son" spoken of in these verses?             |
+| Reference                 | Question                                                     |
+| ------------------------- | ------------------------------------------------------------ |
+| HEB 1:1   | A que se refere a expressão “nossos pais”?                   |
+| HEB 1:2   | O que significa que o Filho é "herdeiro de todas as coisas"? |
+| HEB 1:2-3 | Who is the "Son" spoken of in these verses?                  |
 
-The spreadsheet can have more columns as well, but all columns except the "reference" and "question" columns will not be used. The TSV files published by unfoldingWord are in a slightly different format, but can be imported to Scripture Forge too.
+A planilha também pode ter mais colunas, mas todas as colunas exceto as colunas "referência" e "pergunta" não serão usadas. Os arquivos TSV publicados pelo unfoldingWord têm um formato um pouco diferente, mas também podem ser importados para o Scripture Forge.
 
 :::note
 
-The reference needs to have the book name abbreviated the same way Paratext abbreviates book names. For example, **HEB 1:1** will work, but **Hebrews 1:1** will not work.
+A referência deve ter o nome do livro abreviado da mesma forma que o Paratext abrevia os nomes dos livros. Por exemplo, **HEB 1:1** é a forma aceita, mas a forma **hebraico 1:1** não é aceita.
 
 :::
 
-If you need help getting your spreadsheet into the right format to import to Scripture Forge, we would be happy to help you. Just send an email to [help@scriptureforge.org](mailto:help@scriptureforge.org).
+Se precisar de ajuda para deixar sua planilha no formato certo para importar no Scripture Forge, teremos prazer em ajudá-lo. Apenas envie um e-mail para [help@scriptureforge.org](mailto:help@scriptureforge.org).
 
-1. Save your spreadsheet as a CSV file.
+1. Salve sua planilha como um arquivo CSV.
 
    :::note
 
-   If you are using Microsoft Excel, be sure to select "CSV UTF-8 (Comma delimited) (\*.csv)" as the file type when exporting as CSV.
+   Se você estiver usando o Microsoft Excel, lembre-se de selecionar "CSV UTF-8 (entre vírgulas) (\*.csv)" como o tipo de arquivo ao exportar como CSV.
 
    :::
 
-2. Then in Scripture Forge, click on **Manage questions** under the **Community Checking** section in the navigation sidebar.
+2. Em seguida, no Scripture Forge, clique em **Gerenciar perguntas** na seção **Verificação da comunidade**, na barra lateral de navegação.
 
-3. Then click on the **Import** button. A dialog will open requesting for you to choose where you want to import questions from.
+3. Em seguida, clique no botão **Importar**. Uma caixa de diálogo abrirá pedindo que você escolha de onde você deseja importar as perguntas.
 
-4. Click on **Import from CSV file** and select the file.
-   1. If you have some rows in your file that don't have a valid reference and question, a warning will be shown letting you know that these rows will be skipped.
-   2. Otherwise you will be shown a list of questions.
+4. Clique em **Importar do arquivo CSV** e selecione o arquivo.
+   1. Se você tem algumas linhas em seu arquivo que não têm uma referência e pergunta válidas, será mostrado um aviso dando ciência que essas linhas serão ignoradas.
+   2. Caso contrário, será apresentada uma lista de perguntas.
 
 ### Import all questions {#1850d745ac9e80b59ae8cabac1b67e7f}
 
-To import all of the questions in the CSV file, follow these steps:
+Para importar todas as perguntas do arquivo CSV, siga estas etapas:
 
-1. Click the checkbox at the top of the list. This will select all the questions.
-2. Click **Import Selected Questions**.
+1. Clique na caixa de seleção no topo da lista. Isso selecionará todas as perguntas.
+2. Clique em **Importar Perguntas Selecionadas**.
 
 ### Import a subset of questions {#1850d745ac9e8045aa5bd2ab9ce99fbc}
 
-You can also filter for a subset of the questions:
+Você também pode filtrar para um subconjunto das perguntas:
 
-1. Use the **Reference from** and **Reference to** boxes to specify the verses that you want the questions to start and end at.
-2. For example, if you only want to import questions for Mark 5:
-   1. Put **MRK 5:1** in the **Reference from** box.
-   2. Put **MRK 5:43** in the **Reference to** box.
-3. Click the checkbox at the top of the list to select all questions. Only the questions that are shown will be selected.
-4. Click **Import Selected Questions**.
+1. Use as caixas de **referências de** e **referências até** para especificar os versículos em que você deseja que as questões comecem e terminem.
+2. Por exemplo, se você quiser importar apenas as perguntas sobre Marcos 5:
+   1. Insira **MRK 5:1** no campo **Referência de**.
+   2. Insira **MRK 5:43** no campo **Referência até**.
+3. Clique na caixa de seleção no topo da lista para selecionar todas as questões. Only the questions that are shown will be selected.
+4. Clique em **Importar Perguntas Selecionadas**.
 
 :::note
 
@@ -105,8 +105,8 @@ To import questions from Transcelerator:
 5. Type the translations of the English questions you want to use in the **Translation** column. For each question that's ready, select the **Confirmed** check box for the questions.
 6. Close Transcelerator, and do a send and receive with Paratext.
 7. In Scripture Forge, in the navigation sidebar, click **Sync with Paratext**. On the page that opens, click **Sync with Paratext** to send and receive the Transcelerator questions from Paratext.
-8. Click on **Manage questions** under the **Community Checking** section in the navigation sidebar. Then click on the **Import** button.
-9. A dialog will open requesting for you to choose where you want to import questions from. Click **Import from Transcelerator**.
+8. Click on **Manage questions** under the **Community Checking** section in the navigation sidebar. Em seguida, clique no botão **Importar**.
+9. Uma caixa de diálogo abrirá pedindo que você escolha de onde você deseja importar as perguntas. Click **Import from Transcelerator**.
 10. Select the questions you want to import. The steps for doing this are exactly the same as in the section above titled **Importing questions from a spreadsheet**. Refer to that section for instructions on filtering for the questions you want.
 11. Click **Import Selected Questions** and your questions will be added to the project.
 
@@ -143,11 +143,11 @@ If you already have audio recorded, there are several options for creating timin
 
 You can automatically generate timing files using aeneas by following [these instructions](https://software.sil.org/downloads/r/scriptureappbuilder/Scripture-App-Builder-07-Using-aeneas-for-Audio-Text-Synchronization.pdf).
 
-Alternatively, you can manually create timing files using Audacity by following [this guide](https://software.sil.org/downloads/r/scriptureappbuilder/Scripture-App-Builder-06-Using-Audacity-for-Audio-Text-Synchronization.pdf). Another option is Adobe Audition. Timing data from Adobe Audition is supported in decimal or FPS time formats. We don't support the "samples" format.
+Alternatively, you can manually create timing files using Audacity by following [this guide](https://software.sil.org/downloads/r/scriptureappbuilder/Scripture-App-Builder-06-Using-Audacity-for-Audio-Text-Synchronization.pdf). Outra opção é o Adobe Audition. Os dados de temporização do Adobe Audition são compatíveis nos formatos de tempo decimal ou em FPS. Não temos suporte para o formato “samples”.
 
 ### Attaching audio {#1850d745ac9e80668685c9ea58252d6b}
 
-To upload audio and timing files, in the sidebar click **Questions & answers**, navigate to the chapter you want to attach audio to, and then click the **Manage Audio** icon in the top right corner. Click **Browse Files** and select the audio recording and associated timing file for that chapter, then click **Save**.
+Para enviar arquivos de áudio e temporização, na barra lateral, clique em **Perguntas e respostas**, Navegue para o capítulo onde você quer anexar o áudio e, em seguida, clique no ícone **Gerenciar Áudio** no canto superior direito. Clique em **Procurar Arquivos** e selecione a gravação de áudio e o arquivo de tempo associado a esse capítulo, e então clique em **Salvar**.
 
 ![](./645317227.png)
 
