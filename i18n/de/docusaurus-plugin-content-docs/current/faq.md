@@ -22,7 +22,7 @@ slug: /faq
    - **Ein Problem melden:** [https://scriptureforge.freshdesk.com/support/tickets/new](https://scriptureforge.freshdesk.com/support/tickets/new) E-Mail: help@scriptureforge.org
    - **Fragen und Unterstützung:** E-Mail: help@scriptureforge.org
 
-## Fragen zu Quellen und zur Schulung des Modells {#1b30d745ac9e80e791d9f0c3ee971c5c}
+## Questions about sources and training a translation model {#1b30d745ac9e80e791d9f0c3ee971c5c}
 
 1. Wie verbessere ich die Qualität meiner Entwürfe?
 
@@ -48,36 +48,40 @@ slug: /faq
 
    _Dies bedeutet, dass das Festlegen des Ausgangstextes nicht erfolgreich war. Du kannst die Seite aktualisieren und es erneut versuchen_
 
-## Fragen zum Erstellen von Entwürfen {#1b30d745ac9e8095b256da102cecb88a}
+## Questions about draft generation {#1b30d745ac9e8095b256da102cecb88a}
 
 1. Wie lange dauert es, meinen Entwurf zu generieren?
 
    _Das Generieren von Entwürfen dauert derzeit etwa eineinhalb Stunden, kann aber je nach Serververfügbarkeit und Anzahl der angeforderten Bücher manchmal auch deutlich länger dauern. Sollte das Generieren des Entwurfs eine ungewöhnlich lange Zeit in Anspruch nimmt, wende Dich bitte an uns, um das Problem zu melden._
 
-2. Wie weiß ich, wann mein Entwurf fertig ist?
+2. Can I turn off my computer while the draft is being generated?
+
+   _Yes. The draft is generated on remote servers and will be available on the "Generate draft" page when it is complete. Once you have clicked the "Generate draft" button, your draft is in progress and you can close your browser or turn off the computer without affecting the draft generation process._
+
+3. Wie weiß ich, wann mein Entwurf fertig ist?
 
    _Du kannst Dich dafür entscheiden, jeweils eine E-Mail-Benachrichtigung zu erhalten, sobald das Generieren Deines Entwurfs abgeschlossen ist, sodass Du sofort benachrichtigt wirst. Alternativ kannst Du den Status auf der Seite „Entwurf generieren“ überprüfen. Sobald der Vorgang abgeschlossen ist, wird eine Meldung ähnlich der folgenden angezeigt:_
 
    ![](./267304602.png)
 
-3. Warum hat mein Buch nur Kapitel 1 im Projekt?
+4. Warum hat mein Buch nur Kapitel 1 im Projekt?
 
    - _Dem Projekt einen Entwurf hinzuzufügen geschieht Kapitel für Kapitel aus dem Fenster „Generierter Entwurf“ auf der Seite Bearbeiten und Überprüfen. Wenn also nur ein Kapitel hinzugefügt wird, wird es das einzige Kapitel im Projekt sein. Andere Kapitel müssen einzeln hinzugefügt werden._
    - _Du kannst das ganze Buch hinzufügen, indem Du zu „Entwurf generieren“ gehst und den erstellten Entwurf aufrufst. Klicke auf "Zu einem Projekt hinzufügen" und wähle das Projekt aus, dem Du hinzufügen möchtest._
 
-4. Warum steht auf meiner Schaltfläche "Erneut zum Projekt hinzufügen"?
+5. Warum steht auf meiner Schaltfläche "Erneut zum Projekt hinzufügen"?
 
    _Wenn Du ein Kapitel nach dem Ausführen von „Zum Projekt hinzufügen“ bearbeitest und zu dem nicht bearbeiteten SF-Entwurf zurückkehren möchtest, kannst Du den ursprünglichen Entwurf erneut importieren, indem Du auf die Schaltfläche „Erneut zum Projekt hinzufügen“ klickst_
 
-5. Was zeigt die Registerkarte Verlauf?
+6. Was zeigt die Registerkarte Verlauf?
 
    _Auf der Registerkarte „Verlauf“ werden frühere Versionen des ausgewählten Kapitels angezeigt. Um ein Kapitel wiederherzustellen, wähle die gewünschte Version aus und klicke auf „Diese Version wiederherstellen“._
 
-6. Warum ist meine Einleitung eines Buches verkürzt?
+7. Warum ist meine Einleitung eines Buches verkürzt?
 
    _Scripture Forge nutzt das NLLB-Modell für das Generieren von Entwürfen. NLLB ist ein Satzmodell, das bei kurzen Textabschnitten die höchste Genauigkeit aufweist. Um die Genauigkeit zu maximieren, gilt eine Obergrenze von 200 Teilen (Wortteilen) pro übersetztem Segment. Text, der darüber hinausgeht, wird abgeschnitten. Bibelverse werden einzeln übersetzt und überschreiten diese Grenze nur sehr selten. Einleitungen zu Büchern, die länger als die zulässige Länge sind, werden gekürzt, und nur der erste Teil wird übersetzt._
 
-## Fragen zu Qualitätswarnungen für Entwürfe {#f47ac10b58cc4372a5670e02b2c3d479}
+## Questions about draft quality warnings {#f47ac10b58cc4372a5670e02b2c3d479}
 
 1. Warum sehe ich eine Warnung, dass mein Entwurf möglicherweise eine geringere Qualität als üblich aufweist? Was soll ich tun, falls ich diese Warnung sehe?
 

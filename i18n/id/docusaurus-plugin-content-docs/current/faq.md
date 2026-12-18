@@ -22,7 +22,7 @@ slug: /faq
    - **Report an issue:** [https://scriptureforge.freshdesk.com/support/tickets/new](https://scriptureforge.freshdesk.com/support/tickets/new) email: help@scriptureforge.org
    - **Questions and Support:** email: help@scriptureforge.org
 
-## Pertanyaan tentangmodel Sumber dan Pelatihan {#1b30d745ac9e80e791d9f0c3ee971c5c}
+## Questions about sources and training a translation model {#1b30d745ac9e80e791d9f0c3ee971c5c}
 
 1. Bagaimana cara meningkatkan kualitas Konsep saya?
 
@@ -48,36 +48,40 @@ slug: /faq
 
    _Ini berarti bahwa pengaturan sumber tidak berhasil. Anda dapat memuat ulang halaman dan mencoba lagi_
 
-## Pertanyaan tentang Pembuatan Konsep {#1b30d745ac9e8095b256da102cecb88a}
+## Questions about draft generation {#1b30d745ac9e8095b256da102cecb88a}
 
 1. Berapa lama waktu yang dibutuhkan untuk membuat konsep saya?
 
    _Drafts currently take roughly an hour and a half to generate, but can sometimes take much longer depending on server availability and the number of books requested. Jika pembuatan konsep membutuhkan waktu yang sangat lama, silakan melaporkan masalah ini kepada kami._
 
-2. Bagaimana saya bisa tahu kapan konsep saya selesai?
+2. Can I turn off my computer while the draft is being generated?
+
+   _Yes. The draft is generated on remote servers and will be available on the "Generate draft" page when it is complete. Once you have clicked the "Generate draft" button, your draft is in progress and you can close your browser or turn off the computer without affecting the draft generation process._
+
+3. Bagaimana saya bisa tahu kapan konsep saya selesai?
 
    _You can opt-in to receive email notifications when your draft generation completes, so you'll be notified immediately. Alternatively, you can check the "Generate draft" page to see the status. When it's done, you'll see a message similar to this:_
 
    ![](./267304602.png)
 
-3. Mengapa kitab saya hanya memiliki Pasal 1 dalam proyek ini?
+4. Mengapa kitab saya hanya memiliki Pasal 1 dalam proyek ini?
 
    - _Adding a draft to the project happens on a chapter-by-chapter basis from the "Generated draft" tab in the Edit & review page. Jadi, jika hanya satu pasal yang ditambahkan, pasal tersebut akan menjadi satu-satunya pasal yang tersedia dalam proyek. Pasal lain harus ditambahkan secara terpisah._
    - _You can add the whole book by navigating to "Generate draft" and finding the draft that has been generated. Click "Add to a project" and choose the project you want to add it to._
 
-4. Why does my button say "re-add to project"?
+5. Why does my button say "re-add to project"?
 
    _Jika Anda menyunting pasal setelah "menambahkan ke proyek" dan ingin kembali ke konsep SF yang belum disunting, Anda dapat mengimpor kembali konsep asli dengan mengklik tombol "Tambahkan kembali ke proyek"_
 
-5. Apa yang ditampilkan tab Riwayat?
+6. Apa yang ditampilkan tab Riwayat?
 
    _The History tab shows previous versions of the selected chapter. To restore a chapter, select the version you want and click "Restore this version."_
 
-6. Why is my book introduction cut short?
+7. Why is my book introduction cut short?
 
    _Scripture Forge uses the NLLB model to generate drafts. NLLB is a sentence model, and it is most accurate with short segments of text. To maximize accuracy, there is a limit of 200 tokens (word parts) per translated segment, and any text after that point is cut off. Scripture verses are translated one-by-one and very rarely exceed this limit. Paragraph-length book introductions that are longer than the allowed length will be cut off short, and only the first portion will be translated._
 
-## Questions on draft quality warnings {#f47ac10b58cc4372a5670e02b2c3d479}
+## Questions about draft quality warnings {#f47ac10b58cc4372a5670e02b2c3d479}
 
 1. Why do I see a warning that my draft may have lower than normal quality? What should I do if I see this warning?
 

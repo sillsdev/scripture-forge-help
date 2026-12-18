@@ -34,11 +34,11 @@ Cada proyecto es diferente, así que siga las instrucciones que haya recibido de
 
 ### Añadir datos de entrenamiento
 
-Scripture Forge utiliza la traducción completa de tu proyecto para entrenar el modelo de lenguaje. Para añadir más datos de entrenamiento, sube una hoja de cálculo en la sección **Datos de entrenamiento adicionales (opcional)**. Put a source-language sentence in the first column and its translation into your project's language in the second column of each row.
+Scripture Forge utiliza la traducción completa de tu proyecto para entrenar el modelo de lenguaje. Para añadir más datos de entrenamiento, sube una hoja de cálculo en la sección **Datos de entrenamiento adicionales (opcional)**. Escribe una frase en el idioma de origen en la primera columna y su traducción al idioma de tu proyecto en la segunda columna de cada fila.
 
 ### Eligiendo el proyecto fuente
 
-Under **Source**, select the project you want the draft to be translated from. Esto puede ser un proyecto de Paratext o un recurso de Biblioteca Bíblica Digital. Comience a escribir el nombre del proyecto (o el nombre abreviado del proyecto), y la lista se filtrará para mostrar sólo los proyectos que coincidan. Haz clic en el proyecto que quieras utilizar como fuente.
+Bajo **Fuente**, selecciona el proyecto del que quieres que el borrador sea traducido. Esto puede ser un proyecto de Paratext o un recurso de Biblioteca Bíblica Digital. Comience a escribir el nombre del proyecto (o el nombre abreviado del proyecto), y la lista se filtrará para mostrar sólo los proyectos que coincidan. Haz clic en el proyecto que quieras utilizar como fuente.
 
 ![](./configure_sources_draft_source.png)
 

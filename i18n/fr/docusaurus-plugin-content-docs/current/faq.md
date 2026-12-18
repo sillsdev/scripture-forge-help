@@ -22,7 +22,7 @@ slug: /faq
    - **Signaler un problème :** [https://scriptureforge.freshdesk.com/support/tickets/new](https://scriptureforge.freshdesk.com/support/tickets/new) email: help@scriptureforge.org
    - **Questions et Assistance :** courriel : help@scriptureforge.org
 
-## Questions sur les sources et la formation du modèle {#1b30d745ac9e80e791d9f0c3ee971c5c}
+## Questions about sources and training a translation model {#1b30d745ac9e80e791d9f0c3ee971c5c}
 
 1. Comment puis-je améliorer la qualité de mes ébauches
 
@@ -48,36 +48,40 @@ slug: /faq
 
    _Cela signifie que la configuration de la source a échoué. Vous pouvez actualiser la page et essayer à nouveau_
 
-## Questions sur l'ébauchage {#1b30d745ac9e8095b256da102cecb88a}
+## Questions about draft generation {#1b30d745ac9e8095b256da102cecb88a}
 
 1. Combien de temps faut-il pour générer mon ébauche
 
    _La génération des ébauches prend actuellement environ une heure et demie, mais peut parfois prendre beaucoup plus de temps en fonction de la disponibilité des serveurs et du nombre de livres demandés. Si la génération d'ébauche prend un temps exceptionnellement long, veuillez nous contacter pour signaler le problème._
 
-2. Comment saurai-je que mon ébauche est terminé ?
+2. Can I turn off my computer while the draft is being generated?
+
+   _Yes. The draft is generated on remote servers and will be available on the "Generate draft" page when it is complete. Once you have clicked the "Generate draft" button, your draft is in progress and you can close your browser or turn off the computer without affecting the draft generation process._
+
+3. Comment saurai-je que mon ébauche est terminé ?
 
    _Vous pouvez choisir de recevoir des notifications par e-mail dès que la génération de votre ébauche est terminée, afin d'en être informé immédiatement. Vous pouvez également consulter la page « Générer une ébauche » pour vérifier l'état d'avancement. Une fois l'opération terminée, un message similaire à celui-ci s'affichera :_
 
    ![](./267304602.png)
 
-3. Pourquoi mon livre ne comporte-t-il que le chapitre 1 dans le projet ?
+4. Pourquoi mon livre ne comporte-t-il que le chapitre 1 dans le projet ?
 
    - _L'ajout d'une ébauche au projet se fait chapitre par chapitre à partir de la fenêtre « Ébauche générée » de la page Modifier et Réviser. Ainsi, si un seul chapitre est ajouté, ce sera le seul chapitre disponible dans le projet. D'autres chapitres devront être ajoutés individuellement._
    - _Vous pouvez ajouter le livre entier en naviguant vers « Générer une ébauche » et en trouvant l'ébauche qui a été généré. Cliquez sur "Ajouter à un projet" puis sélectionnez le projet vers lequel vous voulez importer._
 
-4. Pourquoi mon bouton dit-il "ré-ajouter au projet"?
+5. Pourquoi mon bouton dit-il "ré-ajouter au projet"?
 
    _Si vous éditez un chapitre après "ajout au projet" et que vous voulez revenir au projet SF ébauche non éditée, vous pouvez réimporter l''ebauche originale en cliquant sur le bouton « Ré-ajouter au projet »_
 
-5. Que montre l'onglet Historique ?
+6. Que montre l'onglet Historique ?
 
    _L'onglet Historique affiche les versions précédentes du chapitre sélectionné. Pour restaurer un chapitre, sélectionnez la version que vous voulez et cliquez sur "Restaurer cette version."_
 
-6. Pourquoi l'introduction de mon livre a-t-elle été raccourcie ?
+7. Pourquoi l'introduction de mon livre a-t-elle été raccourcie ?
 
    _Scripture Forge utilise le modèle NLLB pour générer des ébauches. Le NLLB est un modèle de phrase, et il est plus précis avec de courts segments de texte. Pour maximiser la précision, il y a une limite de 200 jetons (parties de mots) par segment traduit, et tout texte après ce point est coupé. Les versets bibliques sont traduits un par un et très rarement au-delà de cette limite. Les introductions de livres, dont la longueur dépasse la limite autorisée, seront tronquées et seule la première partie sera traduite._
 
-## Questions sur les ébauches d'avertissements de qualité {#f47ac10b58cc4372a5670e02b2c3d479}
+## Questions about draft quality warnings {#f47ac10b58cc4372a5670e02b2c3d479}
 
 1. Pourquoi est-ce que je vois un avertissement indiquant que mon ébauche peut avoir une qualité inférieure à la normale ? Que dois-je faire si je vois cet avertissement ?
 

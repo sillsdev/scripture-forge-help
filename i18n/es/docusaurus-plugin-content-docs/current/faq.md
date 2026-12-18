@@ -22,13 +22,13 @@ slug: /faq
    - **Informar de un problema:** [https://scriptureforge.freshdesk.com/support/tickets/new](https://scriptureforge.freshdesk.com/support/tickets/new) correo electrónico: help@scriptureforge.org
    - **Preguntas y soporte:** correo electrónico: help@scriptureforge.org
 
-## Preguntas sobre las fuentes y el entrenamiento del modelo {#1b30d745ac9e80e791d9f0c3ee971c5c}
+## Questions about sources and training a translation model {#1b30d745ac9e80e791d9f0c3ee971c5c}
 
 1. ¿Cómo puedo mejorar la calidad de mis borradores?
 
    _Hay dos formas principales de mejorar los borradores._
 
-   - _El primero es añadir más datos al modelo de traducción. You can do this by choosing more books in the "Select books to train on" step. Cuantos más datos estén disponibles para la formación, mejores serán los resultados de los borradores._
+   - _El primero es añadir más datos al modelo de traducción. Puedes hacerlo seleccionando más libros en el paso «Seleccione libros en los que entrenar». Cuantos más datos estén disponibles para la formación, mejores serán los resultados de los borradores._
    - _La segunda forma es mejorar la calidad de los datos en el Modelo de traducción. Puede hacerlo asegurándose de que los libros que ha elegido estén bien comprobados por la consistencia en áreas como la ortografía, la puntuación y el contenido. Cuanto mejor sea la calidad de los datos, mejor aprenderá el sistema a generar buenos borradores._
    - _Muchos equipos también se benefician del uso de una retrotraducción actualizada como fuente de formación adicional._
 
@@ -38,46 +38,50 @@ slug: /faq
 
 3. ¿Cómo cambio la fuente o utilizo una versión diferente para entrenar el modelo de traducción?
 
-   _To change the source used for drafting or the reference projects used to train the model, go to "Generate draft" and click "Configure sources." See [Preparing to Generate a Draft](/preparing-for-ai-drafting) for details._
+   _Para cambiar la fuente utilizada para redactar el borrador o los proyectos de referencia empleados para entrenar el modelo, ve a «Generar borrador» y haz clic en «Configurar fuentes». Ver [Preparación para Generar un Borrador](/preparing-for-ai-drafting) para más detalles._
 
 4. ¿Por qué el libro que quiero no aparece en mi lista de libros?
 
-   _If the book you want to draft is missing, check that it has text in your drafting source. For training, check that the book has translated text in your project and matching text in at least one reference project. After adding or updating text in Paratext, run a send/receive and then sync the relevant projects in Scripture Forge._
+   _Si el libro que quieres copiar no aparece, comprueba que haya texto en tu fuente de redacción. Para la formación, comprueba que el libro contenga texto traducido en tu proyecto y texto equivalente en al menos un proyecto de referencia. Después de añadir o actualizar texto en Paratext, ejecuta un enviar/recibir y luego sincroniza los proyectos relevantes en Scripture Forge._
 
 5. ¿Por qué aparece un signo de exclamación rojo cuando selecciono una nueva traducción de origen primario en la página de Configuración?
 
    _Significa que la configuración de la fuente no ha tenido éxito. Puede actualizar la página e intentarlo de nuevo_
 
-## Preguntas sobre redacción {#1b30d745ac9e8095b256da102cecb88a}
+## Questions about draft generation {#1b30d745ac9e8095b256da102cecb88a}
 
 1. ¿Cuánto tarda en generarse mi borrador?
 
    _Actualmente, la generación de los borradores tarda aproximadamente una hora y media, aunque a veces puede llevar mucho más tiempo, dependiendo de la disponibilidad del servidor y del número de libros solicitados. Si la generación del borrador tarda más de lo habitual, póngase en contacto con nosotros para comunicarnos el problema._
 
-2. ¿Cómo sabré cuándo está hecho mi borrador?
+2. Can I turn off my computer while the draft is being generated?
+
+   _Yes. The draft is generated on remote servers and will be available on the "Generate draft" page when it is complete. Once you have clicked the "Generate draft" button, your draft is in progress and you can close your browser or turn off the computer without affecting the draft generation process._
+
+3. ¿Cómo sabré cuándo está hecho mi borrador?
 
    _Puedes activar la opción de recibir notificaciones por correo electrónico cuando finalice la generación de tu borrador, para que te avisen de inmediato. También puedes consultar la página «Generar borrador» para ver el estado. Cuando haya terminado, verás un mensaje similar a este:_
 
    ![](./267304602.png)
 
-3. ¿Por qué mi libro sólo tiene el capítulo 1 en el proyecto?
+4. ¿Por qué mi libro sólo tiene el capítulo 1 en el proyecto?
 
    - _Añadir un borrador al proyecto ocurre sobre una base de capítulo por capítulo desde la pestaña "Borrador Generado" en la página Editar y revisar. Así, si sólo se añade un capítulo, será el único disponible en el proyecto. Otros capítulos tendrán que añadirse individualmente._
    - _Puede añadir el libro completo navegando a "Generar borrador" y encontrando el borrador que se ha generado. Haz clic en "Añadir a un proyecto" y elige el proyecto al que quieres agregarlo._
 
-4. ¿Por qué mi botón dice "volver a añadir al proyecto"?
+5. ¿Por qué mi botón dice "volver a añadir al proyecto"?
 
    _Si edita un capítulo después de "añadir al proyecto" y desea volver al borrador de SF sin editar, puede volver a importar el borrador original haciendo clic en el botón "Volver a añadir al proyecto"._
 
-5. ¿Qué muestra la pestaña Historial?
+6. ¿Qué muestra la pestaña Historial?
 
-   _The History tab shows previous versions of the selected chapter. To restore a chapter, select the version you want and click "Restore this version."_
+   _La pestaña «Historial» muestra las versiones anteriores del capítulo seleccionado. Para restaurar un capítulo, selecciona la versión que desees y haz clic en «Restaurar esta versión»._
 
-6. ¿Por qué se ha acortado la introducción de mi libro?
+7. ¿Por qué se ha acortado la introducción de mi libro?
 
    _Scripture Forge utiliza el modelo NLLB para generar borradores. El NLLB es un modelo de frases, y su precisión es mayor con segmentos cortos de texto. Para garantizar la máxima precisión, hay un límite de 200 tokens (partes de palabra) por segmento traducido, y cualquier texto que supere ese límite se omite. Los versículos de las Escrituras se traducen uno por uno y rara vez superan este límite. Las introducciones de los libros que superen la extensión permitida se recortarán y solo se traducirá la primera parte._
 
-## Preguntas sobre advertencias de calidad de borrador {#f47ac10b58cc4372a5670e02b2c3d479}
+## Questions about draft quality warnings {#f47ac10b58cc4372a5670e02b2c3d479}
 
 1. ¿Por qué veo una advertencia de que mi borrador puede tener una calidad inferior a la normal? ¿Qué debo hacer si veo esta advertencia?
 
