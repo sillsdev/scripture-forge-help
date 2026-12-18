@@ -64,4 +64,8 @@ Si vous utilisez la fonction de génération d'ébauches dès les premières pha
 
 Lors de la dernière étape, consultez les livres que vous avez sélectionnés pour former le modèle, et les livres que vous avez sélectionnés pour ébaucher. Si vous devez apporter des modifications, vous pouvez passer aux étapes précédentes. Une fois que vous êtes satisfait de vos sélections, cliquez sur le bouton "Générer un brouillon" pour démarrer le processus.
 
+### Wait to receive your draft
+
+After clicking "Generate draft," you will see a notification that your draft is queued, followed by a progress indicator when model training begins. The draft generation process runs remotely. After clicking "Generate draft," it is ok to navigate away from the page or close your computer. If you selected email notification, you will receive an email when the draft is ready. Once the draft is ready, you can return to the project "Generate draft" page in Scripture Forge to review, download, or import it.
+
 ![](./generate_draft_summary.png)

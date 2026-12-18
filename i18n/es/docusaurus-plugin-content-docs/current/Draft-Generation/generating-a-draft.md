@@ -28,7 +28,7 @@ Si utilizas un proyecto Paratext independiente para almacenar los borradores gen
 
 ### Seleccione los libros para redactar {#select-the-books-to-draft}
 
-En el segundo paso, seleccione los libros que desea traducir. If the book you want to draft is missing, check that it has text in your drafting source. En general, le sugerimos que redacte un libro a la vez, aunque si está redactando libros más pequeños, puede que le convenga redactar varios a la vez. En el caso de los libros largos, considera la posibilidad de crear un nuevo borrador después de haber completado una parte considerable del libro.
+En el segundo paso, seleccione los libros que desea traducir. Si el libro que quieres copiar no aparece, comprueba que haya texto en tu fuente de redacción. En general, le sugerimos que redacte un libro a la vez, aunque si está redactando libros más pequeños, puede que le convenga redactar varios a la vez. En el caso de los libros largos, considera la posibilidad de crear un nuevo borrador después de haber completado una parte considerable del libro.
 
 ![](./generate_draft_select_books_to_draft.png)
 
@@ -63,5 +63,9 @@ En el siguiente paso, seleccione los libros a utilizar para formar el modelo de 
 ### Confirme sus selecciones
 
 En el último paso, revise los libros que seleccionó para entrenar el modelo y los que seleccionó para el borrador. Si necesita realizar algún cambio, puede volver a los pasos anteriores. Una vez que esté satisfecho con sus selecciones, haga clic en el botón "Generar borrador" para iniciar el proceso.
+
+### Wait to receive your draft
+
+After clicking "Generate draft," you will see a notification that your draft is queued, followed by a progress indicator when model training begins. The draft generation process runs remotely. After clicking "Generate draft," it is ok to navigate away from the page or close your computer. If you selected email notification, you will receive an email when the draft is ready. Once the draft is ready, you can return to the project "Generate draft" page in Scripture Forge to review, download, or import it.
 
 ![](./generate_draft_summary.png)

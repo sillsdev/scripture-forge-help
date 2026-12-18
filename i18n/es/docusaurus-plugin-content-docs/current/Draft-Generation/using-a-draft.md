@@ -7,7 +7,7 @@ slug: /using-a-draft
 Scripture Forge le mostrará cuando su borrador esté listo y listará los libros que fueron borrados. Los borradores generados **no** se importan automáticamente a su proyecto. Puedes previsualizar o importar borradores desde la página **Generar borrador**.
 
 - Para importar **capítulos individuales**, haga clic en un libro, luego sobre el capítulo que se abre, haga clic en "Añadir al proyecto". Los capítulos individuales sólo pueden ser añadidos al proyecto actual.
-- To import **one or more books**, click on "Add to a project". You can choose to import the draft into your main project, or to a different project.
+- Para importar **uno o varios libros**, haz clic en «Añadir a un proyecto». Puedes elegir entre importar el borrador a tu proyecto principal o a otro proyecto.
 
 ![](./draft_complete.png)
 
