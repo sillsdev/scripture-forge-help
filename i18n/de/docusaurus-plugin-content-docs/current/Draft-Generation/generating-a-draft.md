@@ -64,8 +64,8 @@ Im nächsten Schritt wählst Du die Bücher aus, die zur Schulung des Sprachmode
 
 Im letzten Schritt überprüfst Du die Bücher, die Du zur Schulung des Modells ausgewählt hast, sowie die Bücher, die Du fürs Generieren des Entwurf ausgewählt hast. Falls Du Änderungen vornehmen musst, kannst Du mit den vorherigen Schritten fortfahren. Sobald Du mit Deiner Auswahl zufrieden bist, klicke auf die Schaltfläche "Entwurf generieren", um den Vorgang zu starten.
 
-### Wait to receive your draft
+### Warte, bis Du Dein Entwurf erhalten hast
 
-After clicking "Generate draft," you will see a notification that your draft is queued, followed by a progress indicator when model training begins. The draft generation process runs remotely. After clicking "Generate draft," it is ok to navigate away from the page or close your computer. If you selected email notification, you will receive an email when the draft is ready. Once the draft is ready, you can return to the project "Generate draft" page in Scripture Forge to review, download, or import it.
+Nachdem Du auf „Entwurf generieren“ geklickt hast, wird eine Benachrichtigung angezeigt, dass Dein Entwurf in die Warteschlange gestellt wurde. Sobald die Schulung des Modells beginnt, erscheint eine Fortschrittsanzeige. Der Prozess zum Generieren von Entwürfen läuft auf Remote-Servern ab. Nachdem Du auf „Entwurf generieren“ geklickt hast, kannst Du die Seite verlassen oder Deinen Computer herunterfahren. Wenn Du Benachrichtigung per E-Mail ausgewählt hast, erhältst Du eine E-Mail, sobald der Entwurf fertig ist. Sobald der Entwurf fertig ist, kannst Du in Scripture Forge zur Seite „Entwurf generieren“ des Projekts zurückkehren, um diesen anzusehen, herunterzuladen oder zu importieren.
 
 ![](./generate_draft_summary.png)

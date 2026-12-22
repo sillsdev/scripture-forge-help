@@ -1,13 +1,13 @@
 ---
-title: Using Community Checking
+title: Ativar a verificação pela comunidade
 sidebar_position: 0
 slug: /enable-community-checking
 ---
 
-To set up community checking in Scripture Forge, [log in with Paratext](/log-in). You must be an admin of the project to set up community checking.
+Para configurar a verificação pela comunidade no Scripture Forge, [faça login com o Paratext](/log-in). Você deve ser um administrador do projeto para configurar a verificação da comunidade.
 
-If the project hasn't been connected to Scripture Forge yet, [connect the project](/connect-paratext-project) and keep the **Enable Community Checking** checkbox ticked.
+Se o projeto ainda não foi conectado ao Scripture Forge, [conecte o projeto](/connect-paratext-project) e mantenha a caixa de seleção **Habilitar verificação da comunidade** marcada.
 
-If the project has already been connected, you can enable community checking on the **Settings** page. In the **Community checking** section of the settings page, tick the **Enable Community Checking** checkbox as shown in the screenshot below.
+Se o projeto já foi conectado, você pode habilitar a verificação da comunidade na página **Configurações**. Na seção **Verificação da comunidade** da página de configurações, marque a caixa de seleção **Ativar Verificação da Comunidade** conforme mostrado na captura de tela abaixo.
 
 ![](./settings_community_checking.png)

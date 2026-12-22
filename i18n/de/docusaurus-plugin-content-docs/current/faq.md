@@ -22,7 +22,7 @@ slug: /faq
    - **Ein Problem melden:** [https://scriptureforge.freshdesk.com/support/tickets/new](https://scriptureforge.freshdesk.com/support/tickets/new) E-Mail: help@scriptureforge.org
    - **Fragen und Unterstützung:** E-Mail: help@scriptureforge.org
 
-## Questions about sources and training a translation model {#1b30d745ac9e80e791d9f0c3ee971c5c}
+## Fragen über Quellen und über Schulung eines Übersetzungsodells {#1b30d745ac9e80e791d9f0c3ee971c5c}
 
 1. Wie verbessere ich die Qualität meiner Entwürfe?
 
@@ -48,15 +48,15 @@ slug: /faq
 
    _Dies bedeutet, dass das Festlegen des Ausgangstextes nicht erfolgreich war. Du kannst die Seite aktualisieren und es erneut versuchen_
 
-## Questions about draft generation {#1b30d745ac9e8095b256da102cecb88a}
+## Fragen über das Generieren von Entwürfen {#1b30d745ac9e8095b256da102cecb88a}
 
 1. Wie lange dauert es, meinen Entwurf zu generieren?
 
    _Das Generieren von Entwürfen dauert derzeit etwa eineinhalb Stunden, kann aber je nach Serververfügbarkeit und Anzahl der angeforderten Bücher manchmal auch deutlich länger dauern. Sollte das Generieren des Entwurfs eine ungewöhnlich lange Zeit in Anspruch nimmt, wende Dich bitte an uns, um das Problem zu melden._
 
-2. Can I turn off my computer while the draft is being generated?
+2. Kann ich meinen Computer während des Generierens des Entwurfs ausschalten?
 
-   _Yes. The draft is generated on remote servers and will be available on the "Generate draft" page when it is complete. Once you have clicked the "Generate draft" button, your draft is in progress and you can close your browser or turn off the computer without affecting the draft generation process._
+   _Ja. Der Entwurf wird auf Remote-Servern generiert und steht nach Fertigstellung auf der Seite „Entwurf generieren“ zur Verfügung. Sobald Du auf die Schaltfläche „Entwurf generieren“ geklickt hast, wird Dein Entwurf erstellt, und Du kannst Deinen Browser schließen oder den Computer ausschalten, ohne dass dies Auswirkungen auf den Generierungsprozess des Entwurfs hat._
 
 3. Wie weiß ich, wann mein Entwurf fertig ist?
 
@@ -81,7 +81,7 @@ slug: /faq
 
    _Scripture Forge nutzt das NLLB-Modell für das Generieren von Entwürfen. NLLB ist ein Satzmodell, das bei kurzen Textabschnitten die höchste Genauigkeit aufweist. Um die Genauigkeit zu maximieren, gilt eine Obergrenze von 200 Teilen (Wortteilen) pro übersetztem Segment. Text, der darüber hinausgeht, wird abgeschnitten. Bibelverse werden einzeln übersetzt und überschreiten diese Grenze nur sehr selten. Einleitungen zu Büchern, die länger als die zulässige Länge sind, werden gekürzt, und nur der erste Teil wird übersetzt._
 
-## Questions about draft quality warnings {#f47ac10b58cc4372a5670e02b2c3d479}
+## Fragen über Qualitätswarnungen für Entwürfe {#f47ac10b58cc4372a5670e02b2c3d479}
 
 1. Warum sehe ich eine Warnung, dass mein Entwurf möglicherweise eine geringere Qualität als üblich aufweist? Was soll ich tun, falls ich diese Warnung sehe?
 
